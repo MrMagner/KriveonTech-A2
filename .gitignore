@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+
+# Databases / runtime data
+*.db
+*.sqlite
+*.sqlite3
+bioguard_data/
+bioguard_outputs/
+
+# Datasets
+dataset/
+dataset_raw/
+dataset_combined/
+dataset_final/
+dataset_balanced/
+
+# Training outputs
+runs/
+baseline_models/
+generalization_improvement/
+real_world_test/
+
+# Temporary / generated files
+*.log
+*.tmp
+*.temp
+
+# Generated media
+*.mp4
+*.avi
+*.mov
+
+# Other YOLO models / checkpoints
+yolo11s.pt
+yolo26n.pt
+sam2.1_t.pt
+# Research / documentation artifacts
+docs/
+research/
+*.pdf
+*.docx
+
+# Development-only scripts
+analyze_dataset*.py
+assemble_paper.py
+cleanup.py
+diagnostic.py
+fix_fpdf.py
+fix_tests.py
+refactor_app.py
+restore.py
+
+# Dataset / training scripts
+scripts/
+
+From Blurs to Birds Localization and Classification of Hard-to-See Bird Species in Norwegian Wilderness Camera Trap Images
