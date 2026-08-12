@@ -194,7 +194,7 @@ def main():
         st.markdown("---")
         st.subheader("Image Detection")
         
-        uploaded_file = st.file_uploader("Upload an image for analysis...", type=['jpg', 'jpeg', 'png'])
+        uploaded_file = st.file_uploader("Upload an image for analysis...", type=['jpg', 'jpeg', 'png', 'webp'])
         
         if uploaded_file is not None:
             image = Image.open(uploaded_file).convert("RGB")
@@ -302,7 +302,7 @@ def main():
         st.markdown("---")
         st.subheader("Batch Image Processing")
         
-        uploaded_files = st.file_uploader("Upload multiple images...", type=['jpg', 'jpeg', 'png'], accept_multiple_files=True)
+        uploaded_files = st.file_uploader("Upload multiple images...", type=['jpg', 'jpeg', 'png', 'webp'], accept_multiple_files=True)
         
         if uploaded_files:
             st.write(f"**{len(uploaded_files)} images selected.**")
